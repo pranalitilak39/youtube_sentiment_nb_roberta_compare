@@ -1,0 +1,10 @@
+streamlit==1.47.1
+transformers==4.54.0
+torch
+pandas==2.3.1
+matplotlib==3.10.3
+wordcloud==1.9.4
+google-api-python-client==2.177.0
+scikit-learn==1.5.2
+textblob==0.18.0.post0
+nltk==3.9.1
